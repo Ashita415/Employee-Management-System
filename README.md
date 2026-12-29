@@ -10,7 +10,7 @@ A full-stack web application built using React.js, Java, Spring Boot, and MySQL 
 
 Employee Management System is a web application that allows users to manage employee information through a simple interface.
 
-It provides basic CRUD operations to create, view, update, and delete employee records.
+It provides basic CRUD operations to create, read, update, and delete employee records.
 
 ## ✨ Features
 
